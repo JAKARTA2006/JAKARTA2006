@@ -4,9 +4,9 @@ Autor do **[METRÔ SP: Underground Life](https://github.com/JAKARTA2006/JAKARTA2
 
 ## 🎮 Baixar o jogo
 
-### [⬇ Baixar para Windows (44 MB)](https://github.com/JAKARTA2006/JAKARTA2006/raw/main/MetroSP-windows.zip)
+### [⬇ Baixar para Windows (63 MB)](https://github.com/JAKARTA2006/JAKARTA2006/raw/main/MetroSP-windows.zip)
 
-Extraia o zip e abra `MetroSP.exe`. Não precisa instalar nada. É uma versão de teste, com as estações Sé e Luz, turno valendo pontos e placar no seu computador.
+Extraia o zip e abra `MetroSP.exe`. Não precisa instalar nada. É uma versão de teste, com todas as estações em operação, guia de rotas (escolha onde você está e aonde quer chegar), turno valendo pontos entre Sé e Luz e placar no seu computador. Os tempos de viagem são estimativas: antes de viajar de verdade, confira os avisos das operadoras.
 
 O Windows pode mostrar um aviso na primeira vez, porque o programa ainda não tem assinatura digital. Projeto de fã, sem vínculo com o Metrô ou a CPTM.
 
