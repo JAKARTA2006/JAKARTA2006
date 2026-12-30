@@ -10,6 +10,10 @@ Extraia o zip e abra `MetroSP.exe`. Não precisa instalar nada. É uma versão d
 
 O Windows pode mostrar um aviso na primeira vez, porque o programa ainda não tem assinatura digital. Projeto de fã, sem vínculo com o Metrô ou a CPTM.
 
+### [⬇ Baixar para PlayStation, em CHD (24 MB)](https://github.com/JAKARTA2006/JAKARTA2006/raw/main/MetroSP-playstation.chd)
+
+Para emuladores de PlayStation 1, como RetroArch, DuckStation e portáteis do tipo RS36S. Nos portáteis, copie o arquivo para a pasta `psx`. Tem a rede inteira, o mapa e o guia de rotas. É uma versão de teste, conferida só em emuladores no computador. Não é um produto da Sony nem tem vínculo com ela. [Licenças dos componentes livres](licencas-playstation).
+
 ## ☕ Pague-me um café
 
 Gostou do projeto? Contribua com um Pix de qualquer valor: abra o app do seu banco, escolha Pix e leia o código.
